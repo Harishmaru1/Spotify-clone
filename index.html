@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Spotify - Modern Player</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+      <div class="brand">
+        <img src="logo.png" alt="logo" class="logo">
+        <span>Spotify</span>
+      </div>
+
+      <nav class="nav">
+        <a class="nav-link active"><i class="fas fa-home"></i> Home</a>
+        <a class="nav-link"><i class="fas fa-search"></i> Search</a>
+        <a class="nav-link"><i class="fas fa-book-open"></i> Your Library</a>
+      </nav>
+
+      <div class="playlists">
+        <h4>Playlists</h4>
+        <ul>
+          <li>Liked Songs</li>
+          <li>Chill Beats</li>
+          <li>Top Hits</li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+      <header class="header">
+        <div class="hero-left">
+          <h1>Best of NCS</h1>
+          <p class="muted">No Copyright Sounds • Upbeat mixes</p>
+        </div>
+      </header>
+
+      <section class="content">
+        <div class="songList">
+          <h3>Song list</h3>
+          <div id="songListContainer" class="songItemContainer">
+            <!-- JS populates -->
+          </div>
+        </div>
+
+        <aside class="playerPanel">
+          <div class="coverCard">
+            <img src="covers/1.jpg" alt="cover" id="coverImg" class="coverImg">
+            <div class="coverInfo">
+              <h2 id="masterSongName">Warriyo - Mortals</h2>
+              <p class="muted">No Copyright Sounds</p>
+            </div>
+          </div>
+
+          <div class="controls">
+            <input id="myProgressBar" type="range" min="0" max="100" value="0">
+            <div class="controlButtons">
+              <i id="previous" class="fas fa-step-backward"></i>
+              <i id="masterPlay" class="far fa-play-circle playBtn"></i>
+              <i id="next" class="fas fa-step-forward"></i>
+            </div>
+
+            <div class="nowPlaying">
+              <img id="gif" src="playing.gif" alt="playing" width="48" />
+              <div class="nowText">
+                <span id="nowTitle">Warriyo - Mortals [NCS Release]</span>
+                <span class="muted" id="nowTime">00:00 / 00:00</span>
+              </div>
+            </div>
+          </div>
+
+        </aside>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
